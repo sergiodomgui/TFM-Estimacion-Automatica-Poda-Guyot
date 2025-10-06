@@ -44,9 +44,3 @@ El proyecto sigue una metodología experimental y de ingeniería aplicada, estru
 ## Confidencialidad
 Por motivos de confidencialidad, el contenido completo de este Trabajo Fin de Máster no se publica en este repositorio.  
 Este repositorio tiene únicamente carácter informativo y resume los objetivos, metodología y alcance general del proyecto.  
-
----
-
-## Cita sugerida
-Domingo Guitarte, S. (2025). *Diseño, implementación y evaluación de una metodología para la estimación automática de la poda Guyot en la vid basada en visión artificial con redes neuronales*.  
-Universitat Politècnica de València, Escuela Técnica Superior de Ingeniería Informática.
